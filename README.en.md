@@ -97,6 +97,12 @@ Load-on-boot: `/etc/modules.d/{59-mac80211,60-uwe5622-bsp,61-uwe5622-wifi}`; AP 
 
 Measured (phone client, ~0.5 m): **~116 Mbps** (40 MB over HTTP in ~3 s, TX delta 45.6 MB).
 
+<p align="center"><img src="docs/luci-wireless.png" width="860" alt="LuCI wireless overview"></p>
+
+<p align="center"><sub>LuCI → Network → Wireless: radio1 as Master on 5 GHz ch36, with a phone associated (MAC / host redacted).<br>
+The 0 Mbit/s rate and blank signal columns are the known firmware limitation, not a link problem.</sub></p>
+
+
 ### ⚠️ Cold boot is mandatory after wireless changes
 
 This firmware's AFW **cannot change beacon/IE at runtime**. `wifi reload` wedges the command channel:
