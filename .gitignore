@@ -1,0 +1,7 @@
+# Firmware images are published as GitHub Release assets, never in Git history
+*.img
+*.img.gz
+*.bin
+*.tar.gz
+*.ovpn
+/out/
