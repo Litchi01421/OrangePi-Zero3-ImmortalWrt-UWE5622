@@ -97,6 +97,12 @@ Windows 用 [balenaEtcher](https://etcher.balena.io/)（直接吃 `.gz`）或 Ru
 
 实测（手机作客户端，距板约 0.5 m）：**约 116 Mbps**（40 MB 文件网页下载约 3 秒，接口 TX 增量 45.6 MB）。
 
+<p align="center"><img src="docs/luci-wireless.png" width="860" alt="LuCI 无线概况"></p>
+
+<p align="center"><sub>LuCI → 网络 → 无线：radio1 在 5 GHz ch36 上以 Master 模式工作，已关联手机可见（MAC / 主机已打码）。<br>
+「速率」「接收/发送速率」显示 0 Mbit/s、信号显示 — dBm 是固件限制，不是链路问题。</sub></p>
+
+
 ### ⚠️ 改无线配置必须冷启动
 
 该固件 AFW **不支持运行时改 beacon / IE**。`wifi reload` 会让命令通道堵死：
