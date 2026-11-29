@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="OrangePi Zero3 ImmortalWrt UWE5622 banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#131a24"/>
+      <stop offset="100%" stop-color="#1b1207"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7a18"/>
+      <stop offset="100%" stop-color="#ffb457"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <rect x="0" y="0" width="6" height="420" fill="url(#accent)"/>
+
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="76" y="92" font-size="22" letter-spacing="6" fill="#ffb457" font-weight="600">ORANGE PI ZERO3</text>
+
+    <text x="76" y="176" font-size="56" font-weight="700">ImmortalWrt 24.10.5</text>
+
+    <text x="76" y="238" font-size="34" font-weight="600" fill="#e6edf3">UWE5622 / AW859A · 5 GHz VHT80 Access Point</text>
+
+    <text x="76" y="292" font-size="24" fill="#9fb0c0">Out-of-the-box AP — no extra driver work, no cold-boot chicken-and-egg.</text>
+
+    <g font-size="18" fill="#9fb0c0">
+      <rect x="76" y="330" width="212" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="98" y="356" fill="#e6edf3">kernel 6.6.122</text>
+
+      <rect x="304" y="330" width="176" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="326" y="356" fill="#e6edf3">aarch64 / H618</text>
+
+      <rect x="496" y="330" width="254" height="40" rx="20" fill="#ff7a18" fill-opacity="0.16" stroke="#ff7a18" stroke-opacity="0.55"/>
+      <text x="518" y="356" fill="#ffc38a">~116 Mbps measured</text>
+
+      <rect x="766" y="330" width="200" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="788" y="356" fill="#e6edf3">SDIO 4-bit / 50 MHz</text>
+    </g>
+  </g>
+
+  <g opacity="0.9">
+    <circle cx="1080" cy="120" r="86" fill="none" stroke="#ff7a18" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="1080" cy="120" r="58" fill="none" stroke="#ffb457" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M1046 148a48 48 0 0 1 68 0" fill="none" stroke="#ff7a18" stroke-opacity="0.8" stroke-width="3"/>
+    <path d="M1058 128a30 30 0 0 1 44 0" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="3"/>
+    <circle cx="1080" cy="112" r="7" fill="#ffb457"/>
+  </g>
+</svg>
